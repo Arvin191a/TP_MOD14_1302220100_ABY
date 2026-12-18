@@ -26,3 +26,10 @@ service cloud.firestore {
     }
   }
 }
+
+flutterfire initiate on VS terminal:
+firebase -login
+flutterfire configure
+dart pub add firebase_core
+dart pub add cloud_firestore
+
