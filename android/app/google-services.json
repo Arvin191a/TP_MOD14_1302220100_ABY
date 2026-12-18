@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "224668503455",
+    "project_id": "lokasi-app-5635e",
+    "storage_bucket": "lokasi-app-5635e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:224668503455:android:3306762226851a922541aa",
+        "android_client_info": {
+          "package_name": "com.example.lokasi_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRW2xd0v8Ma-il692TfE6Arg5BjFX591U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
